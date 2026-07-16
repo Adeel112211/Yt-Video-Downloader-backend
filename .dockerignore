@@ -1,0 +1,6 @@
+node_modules
+npm-debug.log
+.DS_Store
+*.zip
+*.mp4
+*-player-script.js
